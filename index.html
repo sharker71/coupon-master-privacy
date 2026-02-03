@@ -3,166 +3,243 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Coupon Master</title>
+  <title>Privacy Policy – Coupon Master</title>
   <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
     body { 
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
       max-width: 900px; 
-      margin: 50px auto; 
-      padding: 20px;
-      line-height: 1.8;
+      margin: 0 auto; 
+      padding: 40px 20px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #ffffff;
+    }
+    
+    h1 { 
+      font-size: 2.2em;
+      color: #000000;
+      border-bottom: 3px solid #FF6B35;
+      padding-bottom: 20px;
+      margin-bottom: 30px;
+      font-weight: 600;
+    }
+    
+    h2 { 
+      font-size: 1.4em;
+      color: #FF6B35;
+      margin-top: 50px;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+    
+    p {
+      margin-bottom: 15px;
       color: #333;
     }
-    h1 { 
-      color: #2c3e50; 
-      border-bottom: 3px solid #FF6B35;
-      padding-bottom: 15px;
+    
+    ul {
+      margin: 15px 0 20px 0;
+      padding-left: 0;
+      list-style: none;
     }
-    h2 { 
-      color: #FF6B35; 
-      margin-top: 40px; 
+    
+    ul li {
+      padding-left: 30px;
+      margin-bottom: 10px;
+      position: relative;
+      line-height: 1.7;
     }
-    .contact-box {
+    
+    ul li:before {
+      content: "•";
+      position: absolute;
+      left: 10px;
+      color: #FF6B35;
+      font-weight: bold;
+      font-size: 1.2em;
+    }
+    
+    .meta-info {
       background: #f8f9fa;
       padding: 20px;
+      border-radius: 6px;
+      margin: 30px 0;
+      border-left: 4px solid #FF6B35;
+    }
+    
+    .meta-info strong {
+      color: #000;
+    }
+    
+    .contact-box {
+      background: #fff5f2;
+      padding: 25px;
       border-left: 4px solid #FF6B35;
       margin: 30px 0;
+      border-radius: 4px;
     }
-    ul {
-      line-height: 2;
-    }
+    
     a {
       color: #FF6B35;
       text-decoration: none;
+      font-weight: 500;
     }
+    
     a:hover {
       text-decoration: underline;
+    }
+    
+    .footer {
+      margin-top: 60px;
+      padding-top: 30px;
+      border-top: 1px solid #e0e0e0;
+      color: #666;
+      font-size: 0.9em;
+    }
+    
+    strong {
+      font-weight: 600;
+      color: #000;
     }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy - Coupon Master</h1>
+  <h1>Privacy Policy – Coupon Master</h1>
   
-  <p><strong>Effective Date:</strong> February 3, 2026</p>
-  <p><strong>Last Updated:</strong> February 3, 2026</p>
-
-  <div class="contact-box">
-    <strong>Contact Information:</strong><br>
-    Rhapsody Studio<br>
-    Email: <a href="mailto:support@rhapsodystudio.it">support@rhapsodystudio.it</a>
+  <div class="meta-info">
+    <p><strong>Effective Date:</strong> February 3, 2026</p>
+    <p style="margin-bottom: 0;"><strong>Last Updated:</strong> February 3, 2026</p>
   </div>
 
   <h2>1. Overview</h2>
-  <p>Coupon Master ("we", "our", or "the app") is a Shopify application that helps merchants create and manage discount codes with automatic tiered pricing based on product tags.</p>
-  <p>This privacy policy explains how we handle data when you use our app.</p>
+  <p>Coupon Master ("the App") is a Shopify application developed and maintained by Rhapsody Studio.</p>
+  <p>The App is a public Shopify app distributed privately, developed for specific merchants and not marketed or listed publicly on the Shopify App Store. It is designed exclusively to manage and apply dynamic discount logic within Shopify stores.</p>
+  <p>This Privacy Policy explains how data is accessed and handled when merchants install and use the App.</p>
 
-  <h2>2. Data Collection</h2>
-  <p><strong>We DO NOT collect, store, or transmit any personal data outside of Shopify's infrastructure.</strong></p>
-  <p>Coupon Master operates entirely within Shopify's secure platform and does not maintain any external databases or servers.</p>
+  <h2>2. Scope of This Policy</h2>
+  <p>This Privacy Policy applies solely to merchants who install and use Coupon Master on their Shopify store.</p>
+  <p>The App is a merchant-facing business tool and is not intended for use by consumers or individuals under the age of 18.</p>
 
-  <h2>3. Data We Access</h2>
-  <p>To provide functionality, the app requires access to the following Shopify data:</p>
+  <h2>3. Data Access and Collection</h2>
+  <p>Coupon Master does not collect or store personal data outside of Shopify's infrastructure.</p>
+  <p>The App accesses limited merchant and store-related data strictly within Shopify's platform and only to the extent necessary to provide its functionality.</p>
+  <p><strong>The App does not:</strong></p>
   <ul>
-    <li><strong>Product Information:</strong> Product tags to determine discount tiers</li>
-    <li><strong>Discount Codes:</strong> To create and manage coupon codes</li>
-    <li><strong>Shop Information:</strong> Basic store metadata required by Shopify apps</li>
-  </ul>
-  <p><strong>Important:</strong> This data is only read at runtime to calculate discounts. No data is stored externally or transmitted to third-party services.</p>
-
-  <h2>4. How We Use Data</h2>
-  <p>Data accessed by Coupon Master is used solely for:</p>
-  <ul>
-    <li>Reading product tags to determine appropriate discount percentages</li>
-    <li>Creating discount codes linked to our discount function</li>
-    <li>Displaying discount management interface in your Shopify admin</li>
+    <li>store data in external databases</li>
+    <li>transmit data to third-party services</li>
+    <li>sell, rent, or share data with third parties</li>
   </ul>
 
-  <h2>5. Data Storage</h2>
-  <p>All data remains within Shopify's secure infrastructure. We do not:</p>
+  <h2>4. Types of Data Accessed</h2>
+  <p>To function correctly, the App may access the following Shopify data:</p>
   <ul>
-    <li>❌ Store data on external servers</li>
-    <li>❌ Create external databases</li>
-    <li>❌ Transmit data to third parties</li>
-    <li>❌ Track user behavior outside of Shopify</li>
+    <li><strong>Product Information</strong> (e.g. product tags or pricing context)</li>
+    <li><strong>Discount Objects</strong> (creation and management of discount codes)</li>
+    <li><strong>Store Information</strong> (basic shop metadata required by Shopify apps)</li>
+  </ul>
+  <p>This data is accessed at runtime only and remains fully within Shopify's systems.</p>
+
+  <h2>5. How Data Is Used</h2>
+  <p>The App uses accessed data exclusively for:</p>
+  <ul>
+    <li>Evaluating existing product discounts</li>
+    <li>Applying dynamic discount logic at checkout</li>
+    <li>Creating and managing app-based discount codes</li>
+    <li>Displaying discount-related configuration interfaces in Shopify Admin</li>
+  </ul>
+  <p>The App does not use data for analytics, profiling, advertising, or tracking purposes.</p>
+
+  <h2>6. Data Storage and Retention</h2>
+  <p>Coupon Master does not retain merchant or customer data.</p>
+  <ul>
+    <li>No external storage is used</li>
+    <li>No persistent datasets are maintained</li>
+    <li>All processing occurs within Shopify's infrastructure</li>
+  </ul>
+  <p><strong>Upon uninstallation:</strong></p>
+  <ul>
+    <li>All API access is immediately revoked by Shopify</li>
+    <li>The App retains no data</li>
+    <li>Any discount codes created remain in the merchant's store under their control</li>
   </ul>
 
-  <h2>6. Third-Party Services</h2>
-  <p>Coupon Master does not integrate with any third-party services. All functionality runs entirely on Shopify's platform using Shopify's native APIs and infrastructure.</p>
+  <h2>7. Third-Party Services</h2>
+  <p>Coupon Master does not integrate with any third-party services, platforms, or analytics providers.</p>
+  <p>All functionality relies exclusively on Shopify's native APIs and infrastructure.</p>
 
-  <h2>7. Cookies and Tracking</h2>
-  <p>The app uses Shopify's standard session cookies required for app authentication. We do not use any additional tracking cookies or analytics tools.</p>
+  <h2>8. Cookies and Tracking</h2>
+  <p>The App uses only Shopify's standard authentication and session mechanisms required for app operation.</p>
+  <p>No additional cookies, tracking technologies, or analytics tools are used.</p>
 
-  <h2>8. Data Security</h2>
-  <p>Your data security is handled by Shopify's enterprise-grade infrastructure, which includes:</p>
+  <h2>9. Data Security</h2>
+  <p>Data security is provided by Shopify's enterprise-grade infrastructure, including:</p>
   <ul>
-    <li>End-to-end encryption</li>
+    <li>Encrypted data transmission</li>
     <li>Regular security audits</li>
     <li>PCI DSS compliance</li>
-    <li>SOC 2 certification</li>
+    <li>SOC 2 certified systems</li>
   </ul>
-  <p>We follow Shopify's security best practices and API guidelines in all aspects of app development.</p>
+  <p>Coupon Master follows Shopify's security and API usage guidelines.</p>
+  <p>Merchants remain responsible for managing staff permissions and access rights within their Shopify Admin.</p>
 
-  <h2>9. Your Rights</h2>
-  <p>As a merchant using Coupon Master, you have the right to:</p>
+  <h2>10. Merchant Rights</h2>
+  <p>Merchants using Coupon Master have the right to:</p>
   <ul>
-    <li><strong>Access:</strong> View what data the app accesses through Shopify's admin interface</li>
-    <li><strong>Uninstall:</strong> Remove the app at any time, which immediately revokes all data access</li>
-    <li><strong>Request Information:</strong> Contact us for details about data handling</li>
-    <li><strong>Data Deletion:</strong> Upon uninstallation, the app loses all access to your data</li>
+    <li>View app permissions and accessed data via Shopify Admin</li>
+    <li>Modify or revoke access at any time by uninstalling the App</li>
+    <li>Request information about data handling practices</li>
   </ul>
+  <p>Uninstalling the App immediately terminates all data access.</p>
 
-  <h2>10. GDPR Compliance</h2>
-  <p>For merchants in the European Union:</p>
+  <h2>11. GDPR Compliance (EU)</h2>
+  <p>For merchants operating in the European Union:</p>
   <ul>
-    <li>We do not process personal data of your customers</li>
-    <li>The app only accesses non-personal merchant data (product tags, discount codes)</li>
-    <li>You maintain full control over your data through Shopify</li>
-    <li>Uninstalling the app immediately terminates data access</li>
-  </ul>
-
-  <h2>11. CCPA Compliance</h2>
-  <p>For merchants in California:</p>
-  <ul>
-    <li>We do not sell merchant or customer data</li>
-    <li>We do not share data with third parties</li>
-    <li>You can request information about data handling at any time</li>
+    <li>The App is not designed to process or store customer personal data</li>
+    <li>No personal data is retained outside Shopify</li>
+    <li>All data remains under the merchant's control within Shopify</li>
+    <li>App access can be revoked at any time via uninstallation</li>
   </ul>
 
-  <h2>12. Children's Privacy</h2>
-  <p>Coupon Master is a business tool for merchants and is not directed at individuals under 18 years of age. We do not knowingly collect information from minors.</p>
-
-  <h2>13. Changes to This Policy</h2>
-  <p>We may update this privacy policy from time to time to reflect changes in our practices or legal requirements. We will notify users of any material changes by:</p>
+  <h2>12. CCPA Compliance (California)</h2>
+  <p>Coupon Master:</p>
   <ul>
-    <li>Posting the updated policy on this page</li>
+    <li>Does not sell personal information</li>
+    <li>Does not share data with third parties</li>
+    <li>Does not perform cross-context behavioral advertising</li>
+  </ul>
+  <p>Merchants may request information regarding data handling at any time.</p>
+
+  <h2>13. Children's Privacy</h2>
+  <p>Coupon Master is a business application intended for merchants.</p>
+  <p>The App is not directed at individuals under the age of 18 and does not knowingly process data related to minors.</p>
+
+  <h2>14. Changes to This Policy</h2>
+  <p>This Privacy Policy may be updated to reflect changes in legal requirements or app functionality.</p>
+  <p><strong>Updates will be communicated by:</strong></p>
+  <ul>
+    <li>Publishing the revised policy</li>
     <li>Updating the "Last Updated" date</li>
-    <li>Sending email notifications for significant changes</li>
   </ul>
 
-  <h2>14. Data Retention</h2>
-  <p>We do not retain any data. When you uninstall the app:</p>
-  <ul>
-    <li>All API access is immediately revoked</li>
-    <li>No residual data remains in our systems (we have no systems to store data)</li>
-    <li>Discount codes created remain in your Shopify store (under your control)</li>
-  </ul>
-
-  <h2>15. Contact Us</h2>
-  <p>If you have any questions, concerns, or requests regarding this privacy policy or how we handle data, please contact us:</p>
-  
+  <h2>15. Contact Information</h2>
+  <p>For any questions regarding this Privacy Policy or data handling practices, please contact:</p>
   <div class="contact-box">
-    <strong>Rhapsody Studio</strong><br>
-    Email: <a href="mailto:support@rhapsodystudio.it">support@rhapsodystudio.it</a><br>
-    <br>
-    <em>We typically respond within 24-48 hours.</em>
+    <p><strong>Rhapsody Studio</strong></p>
+    <p>Email: <a href="mailto:support@rhapsodystudio.it">support@rhapsodystudio.it</a></p>
   </div>
 
-  <h2>16. Shopify's Privacy Policy</h2>
-  <p>As Coupon Master operates on Shopify's platform, Shopify's privacy policy also applies. You can review it at: <a href="https://www.shopify.com/legal/privacy" target="_blank">https://www.shopify.com/legal/privacy</a></p>
+  <h2>16. Shopify Privacy Policy</h2>
+  <p>As Coupon Master operates on Shopify's platform, Shopify's Privacy Policy also applies:</p>
+  <p><a href="https://www.shopify.com/legal/privacy" target="_blank" rel="noopener noreferrer">https://www.shopify.com/legal/privacy</a></p>
 
-  <hr style="margin: 50px 0; border: none; border-top: 1px solid #ddd;">
-
-  <p><em>This privacy policy is compliant with GDPR, CCPA, and Shopify's App Store requirements.</em></p>
-  <p><em>Coupon Master is developed and maintained by Rhapsody Studio.</em></p>
+  <div class="footer">
+    <p><em>Coupon Master is developed and maintained by Rhapsody Studio.</em></p>
+  </div>
 </body>
 </html>
